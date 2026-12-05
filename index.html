@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<!-- Modified by Muhammad Izhan - 26224531 -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Interstellar - Beyond the Stars</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+	<div class="template-link">
+		This website was built using <a href="https://freewebsitetemplates.com/preview/astronomywebsitetemplate/index.html" target="_blank">this free astronomy template</a>
+	</div>
+	<div id="header">
+		<div class="wrapper clearfix">
+			<div id="logo">
+				<a href="index.html">INTERSTELLAR</a>
+			</div>
+			<ul id="navigation">
+				<li class="selected">
+					<a href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="about.html">About</a>
+				</li>
+				<li>
+					<a href="blog.html">Top Moments</a>
+				</li>
+				<li>
+					<a href="gallery.html">Gallery</a>
+				</li>
+				<li>
+					<a href="contact.html">My List</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div id="contents">
+		<div id="adbox">
+			<div class="wrapper clearfix">
+				<div class="info">
+					<h1>Beyond the Stars, Beyond Time.</h1>
+					<p>
+						Interstellar is not just a movie for me. It is an experience that changed the way I look at the universe, at time, and at what it means to be human. Directed by Christopher Nolan and scored by Hans Zimmer, this 2014 masterpiece takes us on a journey through wormholes, across distant planets, and into the heart of a black hole. But at its core, it is a story about a father's love for his daughter, and the lengths he will go to keep his promise.
+					</p>
+					<p>
+						My name is <b>Muhammad Izhan</b>, and this website is my tribute to the greatest space film ever made. Welcome aboard the Endurance.
+					</p>
+				</div>
+				<div class="hero-poster">
+					<img src="images/poster.jpg" alt="Interstellar Movie Poster">
+				</div>
+			</div>
+			<div class="highlight">
+				<h2>Do not go gentle into that good night - <i>rage against the dying of the light.</i></h2>
+			</div>
+		</div>
+		<div class="body clearfix">
+			<div class="side-image">
+				<img src="images/milkyway.jpg" alt="Cooper and Murph under the stars">
+			</div>
+			<p style="font-size:14px; line-height:26px;">
+				In a future where Earth is dying and dust storms consume the land, former NASA pilot Joseph Cooper discovers a secret mission to find humanity a new home among the stars. With his crew aboard the Endurance, Cooper travels through a wormhole near Saturn, visits terrifying alien worlds, and faces the impossible pull of a supermassive black hole called Gargantua. What makes Interstellar truly special is how it blends real science with deep emotion. The time dilation, the wormhole physics, the black hole visuals, all of it was guided by Nobel Prize-winning physicist Kip Thorne. This is not just science fiction. This is science fact wrapped in one of the most moving stories ever told on screen.
+			</p>
+
+			<!-- MY CUSTOM JS FUNCTION: Time Dilation Calculator -->
+			<div class="custom-section">
+				<h2>Time Dilation Calculator</h2>
+				<p style="color:#e8eff4; padding-bottom:10px;">On Miller's planet, 1 hour equals 7 years on Earth. Enter how many hours you spend on Miller's planet and see how much time passes on Earth!</p>
+				<input type="number" id="hoursInput" placeholder="Enter hours">
+				<button onclick="calculateTime()">Calculate</button>
+				<p id="result"></p>
+			</div>
+
+			<!-- MY CUSTOM JS FUNCTION: Random Fact Generator -->
+			<div class="custom-section">
+				<h2>Random Interstellar Fact</h2>
+				<p style="color:#e8eff4; padding-bottom:10px;">Click the button to discover an amazing fact about Interstellar!</p>
+				<button onclick="showFact()">Show Me a Fact!</button>
+				<p id="fact-result"></p>
+			</div>
+		</div>
+	</div>
+	<div id="footer">
+		<div class="body">
+			<div class="wrapper clearfix">
+				<div id="links">
+					<div>
+						<h4>Follow Me</h4>
+						<ul>
+							<li><a href="https://www.instagram.com/i._.zhan" target="_blank">Instagram</a></li>
+							<li><a href="https://github.com/izzoo77" target="_blank">GitHub</a></li>
+						</ul>
+					</div>
+					<div>
+						<h4>Quick Links</h4>
+						<ul>
+							<li><a href="about.html">About the Movie</a></li>
+							<li><a href="blog.html">Top Moments</a></li>
+							<li><a href="gallery.html">Gallery</a></li>
+						</ul>
+					</div>
+				</div>
+				<div id="newsletter">
+					<h4>Interstellar Fan?</h4>
+					<p>Share your thoughts about the movie!</p>
+					<form action="index.html" method="post">
+						<input type="text" value="" placeholder="Your email address">
+						<input type="submit" value="Sign Up!">
+					</form>
+				</div>
+				<p class="footnote">Muhammad Izhan - 26224531 | Introduction to Informatics & Computing</p>
+			</div>
+		</div>
+	</div>
+
+	<script>
+	window.alert("Welcome to my Interstellar website! Explore the universe beyond the stars. I hope you enjoy it!");
+	</script>
+
+	<script>
+	function calculateTime() {
+		var hours = document.getElementById("hoursInput").value;
+		if (hours == "" || hours <= 0) {
+			document.getElementById("result").innerHTML = "Please enter a valid number of hours!";
+			return;
+		}
+		var earthYears = hours * 7;
+		var earthDays = earthYears * 365;
+		document.getElementById("result").innerHTML = hours + " hour(s) on Miller's planet = " + earthYears + " years on Earth! That is about " + earthDays + " days.";
+	}
+	</script>
+
+	<script>
+	var facts = [
+		"Physicist Kip Thorne provided the equations for the black hole Gargantua, and the visual effects team rendered it so accurately that it led to a published scientific paper.",
+		"Christopher Nolan planted 500 acres of corn for the farm scenes in Alberta, Canada. After filming, they sold the corn and made a profit!",
+		"On Miller's planet, every 1 hour equals 7 years on Earth due to the extreme time dilation caused by the nearby black hole Gargantua.",
+		"The Endurance spacecraft was designed as a ring to create artificial gravity through rotation, based on real physics concepts.",
+		"Hans Zimmer composed the entire soundtrack without knowing the plot. Nolan only gave him a one-page letter about a father leaving his child.",
+		"TARS and CASE, the robot companions, were not CGI. They were real puppets operated by actor Bill Irwin on set!",
+		"The wormhole in the movie appears as a sphere, not a flat circle, because a real wormhole in 3D space would look like a spherical bubble.",
+		"Matthew McConaughey's tears during the video messages scene were completely real and unscripted. Nolan used the first take.",
+		"The ticking sound in the Miller's planet soundtrack represents 1.25 seconds per tick, with each tick equal to roughly one day passing on Earth.",
+		"Interstellar won the Academy Award for Best Visual Effects in 2015, beating Guardians of the Galaxy and Dawn of the Planet of the Apes."
+	];
+
+	function showFact() {
+		var randomNumber = Math.floor(Math.random() * facts.length);
+		document.getElementById("fact-result").innerHTML = facts[randomNumber];
+	}
+	</script>
+</body>
+</html>
